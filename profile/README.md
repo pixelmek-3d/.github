@@ -13,9 +13,9 @@ To see it in action, visit the [YouTube Playlist](https://www.youtube.com/playli
 ## Running PixelMek 3D
 
 To run PixelMek 3D, download the appropriate pre-compiled binary for your
-operating system from the latest release:
+operating system from the latest release.
 
-- <https://github.com/pixelmek-3d/pixelmek-3d/releases/latest>
+- [**Download Latest Release**](https://github.com/pixelmek-3d/pixelmek-3d/releases/latest)
 
 From there, expand the `Assets` section and download the appropriate binary file
 or archive (`.tar.gz`) containing the binary file. No installation is necessary.
