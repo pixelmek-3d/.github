@@ -20,9 +20,9 @@ operating system from the latest release.
 From there, expand the `Assets` section and download the appropriate binary file
 or archive (`.tar.gz`) containing the binary file. No installation is necessary.
 
-- Linux - `pixelmek-3d-linux.tar.gz`
+- Windows - `pixelmek-3d-win.zip`
 - MacOS - `pixelmek-3d-macos.tar.gz`
-- Windows - `pixelmek-3d.exe`
+- Linux - `pixelmek-3d-linux.tar.gz`
 
 ## Controls
 
