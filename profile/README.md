@@ -1,7 +1,8 @@
 # PixelMek 3D
 
 PixelMek 3D is an unofficial BattleTech raycasted game using
-community contributed pixel mech artwork.
+community contributed pixel mech artwork, made only using free,
+non-AI generated assets.
 
 Take control of a Pixelized Mek in 3 simulated dimensions to battle from
 inside the cockpit of a 15 meter tall walking combat machine.
