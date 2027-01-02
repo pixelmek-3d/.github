@@ -27,31 +27,8 @@ or archive (`.tar.gz`) containing the binary file. No installation is necessary.
 
 ## Controls
 
-Controls can be remapped in game, the following are the default keyboard and mouse controls.
-
-**Movement**:
-- `W A S D` - Throttle Up/Down, Rotate Left/Right
-- `Space` - Jump Jets (if equipped)
-- `Mouse Motion` - Turret Twist/Pitch
-- `Backspace` - Throttle Reverse
-- `X` - Throttle Stop
-
-**Combat**:
-- `Q` - Target Crosshairs
-- `E` - Target Nearest
-- `T`/`R` - Target Next/Previous
-- `Mouse Left Button` - Fire Selected Weapon/Group
-- `Mouse Right Button` - Select Next Weapon/Group
-- `Backslash` - Group Fire Toggle
-- `1-5` - Select Weapon Group Number
-- `Shift + 1-5` - Set Weapon Group Number on Selected
-
-**Utility**:
-- `Z` - Zoom Toggle
-- `N` - Cycle Nav Point
-- `L` - Light Amplification
-- `P` - Power Toggle
-- `/` - Cycle Radar Range
+Controls can be remapped in game, or
+[**view the default keyboard and mouse controls**](https://github.com/pixelmek-3d/pixelmek-3d/blob/main/README.md#controls).
 
 ## Source code
 
